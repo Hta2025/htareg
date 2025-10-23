@@ -1,0 +1,34 @@
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #f9f9f9;
+}
+.brand-green {
+    color: #0f5132;
+}
+.brand-green-bg {
+    background-color: #198754;
+    transition: background-color 0.3s ease;
+}
+.brand-green-bg:hover {
+    background-color: #157347;
+}
+.hta-logo {
+    max-height: 80px;
+}
+.registration-fields {
+    display: none;
+}
+.payment-card {
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+.payment-card:hover {
+    transform: translateY(-5px);
+}
+.spinner {
+    text-align: center;
+    margin: 20px 0;
+}
+form ol {
+    padding-right: 1.2rem;
+}
